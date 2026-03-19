@@ -1,0 +1,13 @@
+body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+.exam-wrapper { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 90%; max-width: 500px; }
+.header { display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 20px; color: #333; }
+#timer { color: #e74c3c; }
+.option { display: block; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+.option:hover { background: #f8f9fa; }
+.selected { background: #3498db !important; color: white; border-color: #2980b9; }
+.nav-controls { display: flex; justify-content: space-between; margin-top: 20px; }
+button { padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+#next-btn { background: #2ecc71; color: white; }
+#prev-btn { background: #95a5a6; color: white; }
+#submit-btn { background: #e67e22; color: white; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Certification Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="exam-wrapper" id="exam-container">
+        <div class="header">
+            <div id="q-count">Question 1 of 60</div>
+            <div id="timer">60:00</div>
+        </div>
+
+        <div id="question-box">
+            <h2 id="question-text">Loading...</h2>
+            <div id="options-list"></div>
+        </div>
+
+        <div class="nav-controls">
+            <button id="prev-btn" onclick="goBack()" disabled>Back</button>
+            <button id="next-btn" onclick="goNext()">Next</button>
+            <button id="submit-btn" onclick="showResults()" style="display:none;">Submit Exam</button>
+        </div>
+    </div>
+
+    <div id="result-screen" class="exam-wrapper" style="display:none;">
+        <h1>Exam Finished!</h1>
+        <p id="final-score"></p>
+        <button onclick="location.reload()">Try Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
